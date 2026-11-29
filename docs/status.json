@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-28T17:55:13.605903+01:00",
+  "generated_at": "2026-11-29T17:57:30.335744+01:00",
   "price_area": "DK1",
   "vat_included": true,
   "hourly_prices_found": 72,
   "message_files_created": 61,
-  "first_price": "2026-11-27T00:00:00+01:00",
-  "last_price": "2026-11-29T23:00:00+01:00"
+  "first_price": "2026-11-28T00:00:00+01:00",
+  "last_price": "2026-11-30T23:00:00+01:00"
 }
